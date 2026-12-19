@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node / Electron / Web
+node_modules/
+out/
+release/
+*.log
+
+# User saves, credentials & sensitive data (NEVER commit!)
+saves/
+backups/
+workspace/
+*.sav
+*.bin
+*.sfo
+*.dat
+*.sdimg*
+sdimg_*
+config.json
+credentials.json
+.env
+.env.*
+*.token
+*.key
+
+# Upstream cache
+.upstream/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

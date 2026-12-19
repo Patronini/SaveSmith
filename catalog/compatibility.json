@@ -1,0 +1,3179 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19",
+  "summary": {
+    "ps4SavePatches": 267,
+    "ps4Keystones": 117,
+    "ps4Decrypters": 41,
+    "ps4ChecksumFixers": 25,
+    "ps5Plugins": 17
+  },
+  "sources": {
+    "ps4SavePatches": "https://github.com/bucanero/apollo-patches",
+    "saveDecrypters": "https://github.com/bucanero/save-decrypters",
+    "ps5Plugins": "https://github.com/JKamsker/PS5SaveGame-Toolkit",
+    "transferAndCrypto": "https://github.com/earthonion/GarlicTransfer",
+    "garlicSavesApi": "https://garlicsaves.com/api/docs"
+  },
+  "ps5Plugins": [
+    {
+      "plugin": "AstroPlayroom",
+      "platform": "PS5",
+      "title": "ASTRO's PLAYROOM",
+      "maturity": "Experimental",
+      "view": "Coins, saved collectibles, progress/world flags, candidate aliases, maps and raw tree",
+      "edit": "Existing coins/play count and supported booleans; reviewed collectible/world and gatcha-budget presets",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "AtomicHeart",
+      "platform": "PS5",
+      "title": "Atomic Heart",
+      "maturity": "Experimental",
+      "view": "SaveExtension records, populated inventory, asset references and level/skill evidence",
+      "edit": "Existing Amounts, constrained same-category asset replacements and reviewed Amount batches",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "BaldursGate3",
+      "platform": "PS5",
+      "title": "Baldur's Gate 3",
+      "maturity": "Experimental",
+      "view": "Package/resources, metadata, all-owner inventory candidates, live NewAge storage, classes/spell occurrences",
+      "edit": "Supported v18/LSF primitives and summary tokens; bounded NewAge quantities, HP/ability-cache candidates, two-key container reorder and imported-quantity restore. Source rows are not authoritative party identities",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "Cyberpunk2077",
+      "platform": "PS5",
+      "title": "Cyberpunk 2077",
+      "maturity": "Experimental",
+      "view": "Player/inventory, equipment/cyberware, perks, facts, garage/travel and journal diagnostics",
+      "edit": "Money, attributes/point balances, supported stacks, raw Level/Cred/XP/thresholds and existing facts; reviewed stack targets/refills",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "EldenRing",
+      "platform": "PS5",
+      "title": "Elden Ring",
+      "maturity": "Experimental",
+      "view": "Character, inventory/storage, equipment, regulation and raw progress candidates",
+      "edit": "Held runes, mirrored names/history, two allowlisted positive stack types and reviewed rune/refill actions",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "FinalFantasy16",
+      "platform": "PS5",
+      "title": "FF XVI retail/demo",
+      "maturity": "Experimental",
+      "view": "Inventories/banks, equipment, raw ability arrays, player/party context and reference graphs",
+      "edit": "Supported existing IDs/stacks, gear, raw ranks/flags, player/party context and time; reviewed main-stack targets",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "FinalFantasy7",
+      "platform": "PS5",
+      "title": "FF VII Remake/INTERmission, Rebirth retail/demo",
+      "maturity": "Experimental",
+      "view": "Characters, items, materia, gear, mapped progress candidates and reference/world views",
+      "edit": "Gil, mapped counts, HP/MP/XP/level, ordinary materia AP/stars, qualified Rebirth owned-weapon references and individual progress bits; restock/star presets",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "Gearbox",
+      "platform": "PS5",
+      "title": "Borderlands 3 / Tiny Tina's Wonderlands",
+      "maturity": "Experimental",
+      "view": "Character/profile, named inventory/parts, missions, skill references and account mirrors",
+      "edit": "Progression, currencies/keys/ammo, supported serial parts/levels/marks, SDUs/difficulty, import/duplicate/remove; F7 bank/lost-loot and existing account fields. BL4 is research-only and excluded",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "GenericJson",
+      "platform": "PS5",
+      "title": "JSON; Cyberpunk settings, It Takes Two profile, Ridge Racer 2 wrapper",
+      "maturity": "Experimental",
+      "view": "Exact JSON tree, title overlays, recorded choices/defaults and present profile keys",
+      "edit": "Generic scalar/structural JSON; reviewed existing settings, value/index pairs, present minigame/chapter/checkpoint values and wrapper resets",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "GodOfWarRagnarok",
+      "platform": "PS5",
+      "title": "God of War Ragnarök",
+      "maturity": "Experimental",
+      "view": "Wallet/resource/XP/raven counters, gear/skill candidates, flags, references and integrity diagnostics",
+      "edit": "Existing decoded wallet counters, play time and reviewed restore-to-imported counters; preferences remain read-only",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "Insomniac",
+      "platform": "PS5",
+      "title": "Ratchet & Clank: Rift Apart",
+      "maturity": "Experimental",
+      "view": "Weapons/armour/upgrades, collectibles/world, preferences and raw DDL",
+      "edit": "CareerBolts/SpentBolts, seven existing gold-bolt options, 61 scalar boolean preferences and reviewed calculated bolt target",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "Pragmata",
+      "platform": "PS5",
+      "title": "Pragmata",
+      "maturity": "Experimental",
+      "view": "Inventory, gadgets/loadout, progress/quests/world, mission references and raw tree",
+      "edit": "Existing IDs/quantities, header/clocks and supported primitives in five family tabs; reviewed quantities. RSA trailer remains unverified",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "SuckerPunch",
+      "platform": "PS5",
+      "title": "Ghost of Tsushima / Ghost of Yōtei",
+      "maturity": "Experimental",
+      "view": "Tsushima resources/ammo and equipment/technique/world candidates; Yōtei inventory, statistics and gear-registry diagnostics",
+      "edit": "Tsushima existing resources/ammo, supported v48/v49 timer and reviewed quantities; Yōtei 14 eligible existing quantity types and reviewed targets, with unknown checksum tail coverage",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "TalesOfArise",
+      "platform": "PS5",
+      "title": "Tales of Arise EU base game",
+      "maturity": "Experimental",
+      "view": "Sections, characters, inventory/equipment, skill/arte and progress evidence",
+      "edit": "Gald, existing active-character level/HP/SP, recognized consumable quantities and reviewed quantity batches",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "UnrealGvas",
+      "platform": "PS5",
+      "title": "GVAS; Hogwarts Legacy, Jedi: Fallen Order, Sackboy",
+      "maturity": "Experimental",
+      "view": "Nested properties/actors, schema references and Hogwarts database rows",
+      "edit": "Supported existing GVAS scalars, including warned Jedi/Sackboy fields; bounded Hogwarts nonidentity integer/real/text cells in unwrapped, fully decoded image pairs. Known checksum fields and Jedi actor-stream lengths stay read-only",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "Witcher3",
+      "platform": "PS5",
+      "title": "The Witcher 3 Complete Edition",
+      "maturity": "Experimental",
+      "view": "Player/inventory, skills/mutations, Gwent, facts/journal and map-tag evidence",
+      "edit": "Level/XP/free points/Crowns, quantities/durability, existing non-core ranks/Gwent copies; reviewed repair and food/water refill",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    },
+    {
+      "plugin": "XorJson",
+      "platform": "PS5",
+      "title": "obfuscated JSON / Minecraft Dungeons II offline schema",
+      "maturity": "Experimental",
+      "view": "Exact settings/character tree, inventory, attributes, quests/world and reference graph",
+      "edit": "Scalar/structural JSON, reviewed existing-value batches and F7 character/global group edits; unsupported character versions/online modes stay read-only",
+      "source": "JKamsker/PS5SaveGame-Toolkit"
+    }
+  ],
+  "ps4Decrypters": [
+    {
+      "game": "Borderlands 3 (PS4)",
+      "tool": "ps4-borderlands3-decrypter",
+      "path": "ps4-borderlands3-decrypter"
+    },
+    {
+      "game": "Call of Duty: Black Ops (PS4)",
+      "tool": "cod-blackops-decrypter",
+      "path": "cod-blackops-decrypter"
+    },
+    {
+      "game": "Call of Duty: Black Ops 2 (PS4)",
+      "tool": "cod-blackops-decrypter",
+      "path": "cod-blackops-decrypter"
+    },
+    {
+      "game": "Crisis Core: Final Fantasy VII (PS4)",
+      "tool": "ff7cc-decrypter",
+      "path": "ff7cc-decrypter"
+    },
+    {
+      "game": "Dark Souls Remastered (PS4)",
+      "tool": "darksouls-remaster-decrypter",
+      "path": "darksouls-remaster-decrypter"
+    },
+    {
+      "game": "Dead Island 2 (PS4)",
+      "tool": "di2-unpacker",
+      "path": "di2-unpacker"
+    },
+    {
+      "game": "Dead or Alive 5 (PS4)",
+      "tool": "doa5-decrypter",
+      "path": "doa5-decrypter"
+    },
+    {
+      "game": "Dead or Alive 6 (PS4)",
+      "tool": "doa6-decrypter",
+      "path": "doa6-decrypter"
+    },
+    {
+      "game": "Demon Gaze EXTRA (PS4)",
+      "tool": "demongaze-decrypter",
+      "path": "demongaze-decrypter"
+    },
+    {
+      "game": "Diablo III (PS4)",
+      "tool": "diablo3-decrypter",
+      "path": "diablo3-decrypter"
+    },
+    {
+      "game": "Dragon Ball Z Xenoverse 2 (PS4)",
+      "tool": "dbz-xenoverse2-decrypter",
+      "path": "dbz-xenoverse2-decrypter"
+    },
+    {
+      "game": "Dying Light 2 (PS4)",
+      "tool": "dl2-unpacker",
+      "path": "dl2-unpacker"
+    },
+    {
+      "game": "Final Fantasy Pixel Remaster (PS4)",
+      "tool": "ff-pixel-decrypter",
+      "path": "ff-pixel-decrypter"
+    },
+    {
+      "game": "Goat Simulator 3 (PS4)",
+      "tool": "gs3-decrypter",
+      "path": "gs3-decrypter"
+    },
+    {
+      "game": "Grand Theft Auto 5 (PS4)",
+      "tool": "gta5-decrypter",
+      "path": "gta5-decrypter"
+    },
+    {
+      "game": "L.A. Noire (PS4)",
+      "tool": "la-noire-decrypter",
+      "path": "la-noire-decrypter"
+    },
+    {
+      "game": "Like a Dragon: Ishin! (PS4)",
+      "tool": "rgg-decrypter",
+      "path": "rgg-decrypter"
+    },
+    {
+      "game": "MC4 Cheat Decrypter (PS4)",
+      "tool": "mc4-cheat-decrypter",
+      "path": "mc4-cheat-decrypter"
+    },
+    {
+      "game": "Metal Gear Solid V: The Phantom Pain (PS4)",
+      "tool": "mgs5-tpp-decrypter",
+      "path": "mgs5-tpp-decrypter"
+    },
+    {
+      "game": "Metal Gear Solid V: Ground Zeroes (PS4)",
+      "tool": "mgs5-tpp-decrypter",
+      "path": "mgs5-tpp-decrypter"
+    },
+    {
+      "game": "Monster Hunter World (PS4)",
+      "tool": "monsterhunter-world-decrypter",
+      "path": "monsterhunter-world-decrypter"
+    },
+    {
+      "game": "Nioh 2 (PS4)",
+      "tool": "nioh2-decrypter",
+      "path": "nioh2-decrypter"
+    },
+    {
+      "game": "No Man's Sky (PS4)",
+      "tool": "ps4-nms-unpacker",
+      "path": "ps4-nms-unpacker"
+    },
+    {
+      "game": "ShnExt Cheat Decrypter (PS4)",
+      "tool": "shnext-cheat-decrypter",
+      "path": "shnext-cheat-decrypter"
+    },
+    {
+      "game": "Tales of Berseria Remastered (PS4)",
+      "tool": "berseria-decrypter",
+      "path": "berseria-decrypter"
+    },
+    {
+      "game": "The Last of Us Remastered (PS4)",
+      "tool": "naughtydog-decrypter",
+      "path": "naughtydog-decrypter"
+    },
+    {
+      "game": "The Last of Us Part II (PS4)",
+      "tool": "naughtydog-decrypter",
+      "path": "naughtydog-decrypter"
+    },
+    {
+      "game": "The Legend of Heroes: Trails of Cold Steel IV (PS4)",
+      "tool": "trails-cs-unpacker",
+      "path": "trails-cs-unpacker"
+    },
+    {
+      "game": "Tomb Raider VI: Angel of Darkness Remaster (PS4)",
+      "tool": "tr6r-unpacker",
+      "path": "tr6r-unpacker"
+    },
+    {
+      "game": "Uncharted 2 Remastered (PS4)",
+      "tool": "naughtydog-decrypter",
+      "path": "naughtydog-decrypter"
+    },
+    {
+      "game": "Uncharted 3 Remastered (PS4)",
+      "tool": "naughtydog-decrypter",
+      "path": "naughtydog-decrypter"
+    },
+    {
+      "game": "Uncharted 4: A Thief's End (PS4)",
+      "tool": "naughtydog-decrypter",
+      "path": "naughtydog-decrypter"
+    },
+    {
+      "game": "Uncharted: The Lost Legacy (PS4)",
+      "tool": "naughtydog-decrypter",
+      "path": "naughtydog-decrypter"
+    },
+    {
+      "game": "Uncharted: The Nathan Drake Collection (PS4)",
+      "tool": "naughtydog-decrypter",
+      "path": "naughtydog-decrypter"
+    },
+    {
+      "game": "Red Dead Redemption 2 (PS4)",
+      "tool": "rdr2-decrypter",
+      "path": "rdr2-decrypter"
+    },
+    {
+      "game": "Resident Evil Revelations 2 (PS4)",
+      "tool": "re-revelations2-decrypter",
+      "path": "re-revelations2-decrypter"
+    },
+    {
+      "game": "Resident Evil 2 Remake (PS4)",
+      "tool": "ps4-re4r-decrypter",
+      "path": "ps4-re4r-decrypter"
+    },
+    {
+      "game": "Resident Evil 4 Remake (PS4)",
+      "tool": "ps4-re4r-decrypter",
+      "path": "ps4-re4r-decrypter"
+    },
+    {
+      "game": "Shantae: Risky's Revenge: Director's Cut (PS4)",
+      "tool": "shantae-pirates-curse-unpacker",
+      "path": "shantae-pirates-curse-unpacker"
+    },
+    {
+      "game": "Shin Megami Tensei V (PS4)",
+      "tool": "smt5-decrypter",
+      "path": "smt5-decrypter"
+    },
+    {
+      "game": "Terraria (PS4)",
+      "tool": "ps4-terraria-decrypter",
+      "path": "ps4-terraria-decrypter"
+    }
+  ],
+  "ps4ChecksumFixers": [
+    {
+      "game": "Alien: Isolation (PS3/PS4)",
+      "tool": "alien-checksum-fixer",
+      "path": "alien-checksum-fixer"
+    },
+    {
+      "game": "Dead Rising (PS4)",
+      "tool": "deadrising-checksum-fixer",
+      "path": "deadrising-checksum-fixer"
+    },
+    {
+      "game": "Death Stranding (PS4)",
+      "tool": "dstranding-checksum-fixer",
+      "path": "dstranding-checksum-fixer"
+    },
+    {
+      "game": "Digimon World Next Order (PS4)",
+      "tool": "ps4-digimon-checksum-fixer",
+      "path": "ps4-digimon-checksum-fixer"
+    },
+    {
+      "game": "Far Cry 5 (PS4)",
+      "tool": "far-cry-5-checksum-fixer",
+      "path": "far-cry-5-checksum-fixer"
+    },
+    {
+      "game": "Kingdom Hearts III (PS4)",
+      "tool": "kh3-checksum-fixer",
+      "path": "kh3-checksum-fixer"
+    },
+    {
+      "game": "LUNAR Remastered Collection (PS4)",
+      "tool": "lunar-checksum-fixer",
+      "path": "lunar-checksum-fixer"
+    },
+    {
+      "game": "Mafia III (PS4)",
+      "tool": "mafia3-checksum-fixer",
+      "path": "mafia3-checksum-fixer"
+    },
+    {
+      "game": "Middle-Earth: Shadow of Mordor (PS4)",
+      "tool": "mearth-checksum-fixer",
+      "path": "mearth-checksum-fixer"
+    },
+    {
+      "game": "Middle-Earth: Shadow of War (PS4)",
+      "tool": "mearth-checksum-fixer",
+      "path": "mearth-checksum-fixer"
+    },
+    {
+      "game": "Monster Hunter Rise (PS4)",
+      "tool": "re7-checksum-fixer",
+      "path": "re7-checksum-fixer"
+    },
+    {
+      "game": "Resident Evil 3 Remake (PS4)",
+      "tool": "re7-checksum-fixer",
+      "path": "re7-checksum-fixer"
+    },
+    {
+      "game": "Resident Evil 5 (PS4)",
+      "tool": "re5-checksum-fixer",
+      "path": "re5-checksum-fixer"
+    },
+    {
+      "game": "Resident Evil 6 (PS4)",
+      "tool": "re6-checksum-fixer",
+      "path": "re6-checksum-fixer"
+    },
+    {
+      "game": "Resident Evil 7: Biohazard (PS4)",
+      "tool": "re7-checksum-fixer",
+      "path": "re7-checksum-fixer"
+    },
+    {
+      "game": "Resident Evil Resistance (PS4)",
+      "tool": "re7-checksum-fixer",
+      "path": "re7-checksum-fixer"
+    },
+    {
+      "game": "Resident Evil Village (PS4)",
+      "tool": "re7-checksum-fixer",
+      "path": "re7-checksum-fixer"
+    },
+    {
+      "game": "Strider (PS4)",
+      "tool": "strider-checksum-fixer",
+      "path": "strider-checksum-fixer"
+    },
+    {
+      "game": "Sword Art Online: Fatal Bullet (PS4)",
+      "tool": "sao-fb-checksum-fixer",
+      "path": "sao-fb-checksum-fixer"
+    },
+    {
+      "game": "Tales of Symphonia Remastered (PS4)",
+      "tool": "tosr-checksum-fixer",
+      "path": "tosr-checksum-fixer"
+    },
+    {
+      "game": "The Legend of Heroes: Beyond the Horizon (PS4)",
+      "tool": "trails-checksum-fixer",
+      "path": "trails-checksum-fixer"
+    },
+    {
+      "game": "The Legend of Heroes: Trails from Zero (PS4)",
+      "tool": "trails-zero-checksum-fixer",
+      "path": "trails-zero-checksum-fixer"
+    },
+    {
+      "game": "The Legend of Heroes: Trails through Daybreak (PS4)",
+      "tool": "trails-checksum-fixer",
+      "path": "trails-checksum-fixer"
+    },
+    {
+      "game": "The Legend of Heroes: Trails through Daybreak II (PS4)",
+      "tool": "trails-checksum-fixer",
+      "path": "trails-checksum-fixer"
+    },
+    {
+      "game": "The Legend of Heroes: Trails to Azure (PS4)",
+      "tool": "trails-zero-checksum-fixer",
+      "path": "trails-zero-checksum-fixer"
+    }
+  ],
+  "ps4SavePatches": [
+    {
+      "titleId": "CUSA00004",
+      "platform": "PS4",
+      "title": "Infamous Second Son",
+      "cheatCount": 3,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00004.savepatch"
+    },
+    {
+      "titleId": "CUSA00006",
+      "platform": "PS4",
+      "title": "Knack",
+      "cheatCount": 16,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00006.savepatch"
+    },
+    {
+      "titleId": "CUSA00009",
+      "platform": "PS4",
+      "title": "Assassin's Creed IV - Black Flag",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00009.savepatch"
+    },
+    {
+      "titleId": "CUSA00010",
+      "platform": "PS4",
+      "title": "Assassins Creed Black Flag",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00010.savepatch"
+    },
+    {
+      "titleId": "CUSA00053",
+      "platform": "PS4",
+      "title": "Middle-earth: Shadow of Mordor",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00053.savepatch"
+    },
+    {
+      "titleId": "CUSA00057",
+      "platform": "PS4",
+      "title": "Strider",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00057.savepatch"
+    },
+    {
+      "titleId": "CUSA00087",
+      "platform": "PS4",
+      "title": "Strider",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00087.savepatch"
+    },
+    {
+      "titleId": "CUSA00107",
+      "platform": "PS4",
+      "title": "Tomb Raider: Definitive Edition",
+      "cheatCount": 14,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00107.savepatch"
+    },
+    {
+      "titleId": "CUSA00109",
+      "platform": "PS4",
+      "title": "Tomb Raider: Definitive Edition",
+      "cheatCount": 14,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00109.savepatch"
+    },
+    {
+      "titleId": "CUSA00202",
+      "platform": "PS4",
+      "title": "Knack",
+      "cheatCount": 9,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00202.savepatch"
+    },
+    {
+      "titleId": "CUSA00203",
+      "platform": "PS4",
+      "title": "The Evil Within",
+      "cheatCount": 21,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00203.savepatch"
+    },
+    {
+      "titleId": "CUSA00206",
+      "platform": "PS4",
+      "title": "Assassins Creed Black Flag",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00206.savepatch"
+    },
+    {
+      "titleId": "CUSA00207",
+      "platform": "PS4",
+      "title": "Bloodborne",
+      "cheatCount": 45,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00207.savepatch"
+    },
+    {
+      "titleId": "CUSA00211",
+      "platform": "PS4",
+      "title": "Metal Gear Solid 5: Ground Zeroes",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00211.savepatch"
+    },
+    {
+      "titleId": "CUSA00218",
+      "platform": "PS4",
+      "title": "Metal Gear Solid 5: Ground Zeroes",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00218.savepatch"
+    },
+    {
+      "titleId": "CUSA00223",
+      "platform": "PS4",
+      "title": "Infamous Second Son",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00223.savepatch"
+    },
+    {
+      "titleId": "CUSA00242",
+      "platform": "PS4",
+      "title": "Diablo III",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00242.savepatch"
+    },
+    {
+      "titleId": "CUSA00341",
+      "platform": "PS4",
+      "title": "Uncharted 4: A Thief's End",
+      "cheatCount": 4,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00341.savepatch"
+    },
+    {
+      "titleId": "CUSA00362",
+      "platform": "PS4",
+      "title": "Alien: Isolation",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00362.savepatch"
+    },
+    {
+      "titleId": "CUSA00363",
+      "platform": "PS4",
+      "title": "Alien: Isolation",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00363.savepatch"
+    },
+    {
+      "titleId": "CUSA00375",
+      "platform": "PS4",
+      "title": "The Evil Within",
+      "cheatCount": 16,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00375.savepatch"
+    },
+    {
+      "titleId": "CUSA00411",
+      "platform": "PS4",
+      "title": "Grand Theft Auto V",
+      "cheatCount": 6,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00411.savepatch"
+    },
+    {
+      "titleId": "CUSA00419",
+      "platform": "PS4",
+      "title": "Grand Theft Auto V",
+      "cheatCount": 6,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00419.savepatch"
+    },
+    {
+      "titleId": "CUSA00462",
+      "platform": "PS4",
+      "title": "Far Cry 4",
+      "cheatCount": 9,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00462.savepatch"
+    },
+    {
+      "titleId": "CUSA00552",
+      "platform": "PS4",
+      "title": "The Last of Us: Remastered",
+      "cheatCount": 13,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00552.savepatch"
+    },
+    {
+      "titleId": "CUSA00556",
+      "platform": "PS4",
+      "title": "The Last of Us: Remastered",
+      "cheatCount": 13,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00556.savepatch"
+    },
+    {
+      "titleId": "CUSA00705",
+      "platform": "PS4",
+      "title": "Natural Doctrine",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00705.savepatch"
+    },
+    {
+      "titleId": "CUSA00836",
+      "platform": "PS4",
+      "title": "Fat Princess",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00836.savepatch"
+    },
+    {
+      "titleId": "CUSA00900",
+      "platform": "PS4",
+      "title": "BloodBorne",
+      "cheatCount": 84,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00900.savepatch"
+    },
+    {
+      "titleId": "CUSA00919",
+      "platform": "PS4",
+      "title": "Samurai Warriors 4",
+      "cheatCount": 10,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00919.savepatch"
+    },
+    {
+      "titleId": "CUSA00924",
+      "platform": "PS4",
+      "title": "Resident Evil Revelations 2",
+      "cheatCount": 32,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA00924.savepatch"
+    },
+    {
+      "titleId": "CUSA01067",
+      "platform": "PS4",
+      "title": "RESIDENT EVIL HD REMASTER",
+      "cheatCount": 18,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01067.savepatch"
+    },
+    {
+      "titleId": "CUSA01140",
+      "platform": "PS4",
+      "title": "Metal Gear Solid 5: The Phantom Pain",
+      "cheatCount": 18,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01140.savepatch"
+    },
+    {
+      "titleId": "CUSA01141",
+      "platform": "PS4",
+      "title": "Resident Evil Revelations 2",
+      "cheatCount": 67,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01141.savepatch"
+    },
+    {
+      "titleId": "CUSA01154",
+      "platform": "PS4",
+      "title": "Metal Gear Solid 5: The Phantom Pain",
+      "cheatCount": 18,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01154.savepatch"
+    },
+    {
+      "titleId": "CUSA01244",
+      "platform": "PS4",
+      "title": "Final Fantasy X HD Remaster",
+      "cheatCount": 88,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01244.savepatch"
+    },
+    {
+      "titleId": "CUSA01401",
+      "platform": "PS4",
+      "title": "Borderlands 2",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01401.savepatch"
+    },
+    {
+      "titleId": "CUSA01587",
+      "platform": "PS4",
+      "title": "Shantae: Risky's Revenge",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01587.savepatch"
+    },
+    {
+      "titleId": "CUSA01609",
+      "platform": "PS4",
+      "title": "Shantae and the Pirate's Curse",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01609.savepatch"
+    },
+    {
+      "titleId": "CUSA01615",
+      "platform": "PS4",
+      "title": "Final Fantasy XV",
+      "cheatCount": 9,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01615.savepatch"
+    },
+    {
+      "titleId": "CUSA01633",
+      "platform": "PS4",
+      "title": "Final Fantasy XV",
+      "cheatCount": 11,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01633.savepatch"
+    },
+    {
+      "titleId": "CUSA01778",
+      "platform": "PS4",
+      "title": "Dead or Alive 5 Last Round",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA01778.savepatch"
+    },
+    {
+      "titleId": "CUSA02320",
+      "platform": "PS4",
+      "title": "Uncharted: Drake's Fortune Remastered",
+      "cheatCount": 4,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02320.savepatch"
+    },
+    {
+      "titleId": "CUSA02337",
+      "platform": "PS4",
+      "title": "Resident Evil 0",
+      "cheatCount": 17,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02337.savepatch"
+    },
+    {
+      "titleId": "CUSA02353",
+      "platform": "PS4",
+      "title": "Salt and Sanctuary",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02353.savepatch"
+    },
+    {
+      "titleId": "CUSA02376",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Syndicate",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02376.savepatch"
+    },
+    {
+      "titleId": "CUSA02377",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Syndicate",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02377.savepatch"
+    },
+    {
+      "titleId": "CUSA02378",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Syndicate",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02378.savepatch"
+    },
+    {
+      "titleId": "CUSA02384",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Syndicate",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02384.savepatch"
+    },
+    {
+      "titleId": "CUSA02389",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Syndicate",
+      "cheatCount": 1,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02389.savepatch"
+    },
+    {
+      "titleId": "CUSA02664",
+      "platform": "PS4",
+      "title": "Disgaea 5",
+      "cheatCount": 62,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02664.savepatch"
+    },
+    {
+      "titleId": "CUSA02769",
+      "platform": "PS4",
+      "title": "Dragon Quest Heroes",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02769.savepatch"
+    },
+    {
+      "titleId": "CUSA02811",
+      "platform": "PS4",
+      "title": "Shantae: Risky's Revenge",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02811.savepatch"
+    },
+    {
+      "titleId": "CUSA02819",
+      "platform": "PS4",
+      "title": "Tom Clancy’s Ghost Recon Wildlands",
+      "cheatCount": 6,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02819.savepatch"
+    },
+    {
+      "titleId": "CUSA02823",
+      "platform": "PS4",
+      "title": "Sword Art Online: Lost Song",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02823.savepatch"
+    },
+    {
+      "titleId": "CUSA02826",
+      "platform": "PS4",
+      "title": "Uncharted: The Nathan Drake Collection",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02826.savepatch"
+    },
+    {
+      "titleId": "CUSA02855",
+      "platform": "PS4",
+      "title": "Samurai Warriors 4-II",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02855.savepatch"
+    },
+    {
+      "titleId": "CUSA02860",
+      "platform": "PS4",
+      "title": "Samurai Warriors 4-II",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02860.savepatch"
+    },
+    {
+      "titleId": "CUSA02902",
+      "platform": "PS4",
+      "title": "Tom Clancy’s Ghost Recon Wildlands",
+      "cheatCount": 6,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02902.savepatch"
+    },
+    {
+      "titleId": "CUSA02961",
+      "platform": "PS4",
+      "title": "Fallout 4",
+      "cheatCount": 31,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02961.savepatch"
+    },
+    {
+      "titleId": "CUSA02962",
+      "platform": "PS4",
+      "title": "Fallout 4",
+      "cheatCount": 31,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA02962.savepatch"
+    },
+    {
+      "titleId": "CUSA03041",
+      "platform": "PS4",
+      "title": "Red dead redemption 2",
+      "cheatCount": 20,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03041.savepatch"
+    },
+    {
+      "titleId": "CUSA03199",
+      "platform": "PS4",
+      "title": "Shantae and the Pirate's Curse",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03199.savepatch"
+    },
+    {
+      "titleId": "CUSA03219",
+      "platform": "PS4",
+      "title": "Star Ocean 5: Integrity And Faithlessness",
+      "cheatCount": 47,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03219.savepatch"
+    },
+    {
+      "titleId": "CUSA03281",
+      "platform": "PS4",
+      "title": "Uncharted 2: Among Thieves Remastered",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03281.savepatch"
+    },
+    {
+      "titleId": "CUSA03282",
+      "platform": "PS4",
+      "title": "Uncharted 3: Drake's Deception Remastered",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03282.savepatch"
+    },
+    {
+      "titleId": "CUSA03448",
+      "platform": "PS4",
+      "title": "Fallout 4",
+      "cheatCount": 31,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03448.savepatch"
+    },
+    {
+      "titleId": "CUSA03450",
+      "platform": "PS4",
+      "title": "Fallout 4",
+      "cheatCount": 31,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03450.savepatch"
+    },
+    {
+      "titleId": "CUSA03604",
+      "platform": "PS4",
+      "title": "Dishonored 2",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03604.savepatch"
+    },
+    {
+      "titleId": "CUSA03613",
+      "platform": "PS4",
+      "title": "Fallout 4",
+      "cheatCount": 31,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03613.savepatch"
+    },
+    {
+      "titleId": "CUSA03617",
+      "platform": "PS4",
+      "title": "Mafia III",
+      "cheatCount": 12,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03617.savepatch"
+    },
+    {
+      "titleId": "CUSA03652",
+      "platform": "PS4",
+      "title": "Mafia III",
+      "cheatCount": 12,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03652.savepatch"
+    },
+    {
+      "titleId": "CUSA03842",
+      "platform": "PS4",
+      "title": "Resident Evil 7: Biohazard",
+      "cheatCount": 10,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03842.savepatch"
+    },
+    {
+      "titleId": "CUSA03856",
+      "platform": "PS4",
+      "title": "Resident Evil 6",
+      "cheatCount": 1,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03856.savepatch"
+    },
+    {
+      "titleId": "CUSA03931",
+      "platform": "PS4",
+      "title": "Tales of Berseria",
+      "cheatCount": 97,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03931.savepatch"
+    },
+    {
+      "titleId": "CUSA03962",
+      "platform": "PS4",
+      "title": "Resident Evil 7: Biohazard",
+      "cheatCount": 10,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03962.savepatch"
+    },
+    {
+      "titleId": "CUSA03979",
+      "platform": "PS4",
+      "title": "BioShock: The Collection",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03979.savepatch"
+    },
+    {
+      "titleId": "CUSA03986",
+      "platform": "PS4",
+      "title": "Bioshock Infinite",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA03986.savepatch"
+    },
+    {
+      "titleId": "CUSA04402",
+      "platform": "PS4",
+      "title": "Middle-earth: Shadow of War",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04402.savepatch"
+    },
+    {
+      "titleId": "CUSA04437",
+      "platform": "PS4",
+      "title": "Resident Evil 5",
+      "cheatCount": 3,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04437.savepatch"
+    },
+    {
+      "titleId": "CUSA04480",
+      "platform": "PS4",
+      "title": "NieR: Automata",
+      "cheatCount": 7,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04480.savepatch"
+    },
+    {
+      "titleId": "CUSA04513",
+      "platform": "PS4",
+      "title": "Dead Rising",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04513.savepatch"
+    },
+    {
+      "titleId": "CUSA04630",
+      "platform": "PS4",
+      "title": "Grand Kingdom Limited Edition",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04630.savepatch"
+    },
+    {
+      "titleId": "CUSA04646",
+      "platform": "PS4",
+      "title": "Grand Kingdom",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04646.savepatch"
+    },
+    {
+      "titleId": "CUSA04671",
+      "platform": "PS4",
+      "title": "Dead Rising",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04671.savepatch"
+    },
+    {
+      "titleId": "CUSA04704",
+      "platform": "PS4",
+      "title": "Resident Evil 4",
+      "cheatCount": 16,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04704.savepatch"
+    },
+    {
+      "titleId": "CUSA04825",
+      "platform": "PS4",
+      "title": "Dead Rising",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04825.savepatch"
+    },
+    {
+      "titleId": "CUSA04893",
+      "platform": "PS4",
+      "title": "Assassins Creed II",
+      "cheatCount": 14,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA04893.savepatch"
+    },
+    {
+      "titleId": "CUSA05070",
+      "platform": "PS4",
+      "title": "Yakuza 0",
+      "cheatCount": 23,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05070.savepatch"
+    },
+    {
+      "titleId": "CUSA05088",
+      "platform": "PS4",
+      "title": "Dragon Ball Z Xenoverse 2",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05088.savepatch"
+    },
+    {
+      "titleId": "CUSA05105",
+      "platform": "PS4",
+      "title": "Tales of Berseria Remastered",
+      "cheatCount": 25,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05105.savepatch"
+    },
+    {
+      "titleId": "CUSA05258",
+      "platform": "PS4",
+      "title": "Tales of Berseria Remastered",
+      "cheatCount": 25,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05258.savepatch"
+    },
+    {
+      "titleId": "CUSA05333",
+      "platform": "PS4",
+      "title": "Skyrim The Elder Scrolls V",
+      "cheatCount": 6,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05333.savepatch"
+    },
+    {
+      "titleId": "CUSA05392",
+      "platform": "PS4",
+      "title": "Digimon World: Next Order",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05392.savepatch"
+    },
+    {
+      "titleId": "CUSA05486",
+      "platform": "PS4",
+      "title": "Skyrim The Elder Scrolls V",
+      "cheatCount": 6,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05486.savepatch"
+    },
+    {
+      "titleId": "CUSA05625",
+      "platform": "PS4",
+      "title": "Assassin's Creed Origins",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05625.savepatch"
+    },
+    {
+      "titleId": "CUSA05787",
+      "platform": "PS4",
+      "title": "Kingdom Hearts 0.2: Birth By Sleep - A Fragmentary Passage",
+      "cheatCount": 180,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05787.savepatch"
+    },
+    {
+      "titleId": "CUSA05877",
+      "platform": "PS4",
+      "title": "Persona 5",
+      "cheatCount": 62,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05877.savepatch"
+    },
+    {
+      "titleId": "CUSA05904",
+      "platform": "PS4",
+      "title": "Far Cry 5",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA05904.savepatch"
+    },
+    {
+      "titleId": "CUSA06166",
+      "platform": "PS4",
+      "title": "Evil Within 2",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA06166.savepatch"
+    },
+    {
+      "titleId": "CUSA06638",
+      "platform": "PS4",
+      "title": "Persona 5",
+      "cheatCount": 62,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA06638.savepatch"
+    },
+    {
+      "titleId": "CUSA06740",
+      "platform": "PS4",
+      "title": "Dragon Quest Heroes 2",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA06740.savepatch"
+    },
+    {
+      "titleId": "CUSA06997",
+      "platform": "PS4",
+      "title": "Yakuza Kiwami",
+      "cheatCount": 14,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA06997.savepatch"
+    },
+    {
+      "titleId": "CUSA07123",
+      "platform": "PS4",
+      "title": "Nioh",
+      "cheatCount": 78,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07123.savepatch"
+    },
+    {
+      "titleId": "CUSA07211",
+      "platform": "PS4",
+      "title": "Final Fantasy 7 Remake",
+      "cheatCount": 16,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07211.savepatch"
+    },
+    {
+      "titleId": "CUSA07408",
+      "platform": "PS4",
+      "title": "God of War",
+      "cheatCount": 8,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07408.savepatch"
+    },
+    {
+      "titleId": "CUSA07410",
+      "platform": "PS4",
+      "title": "God of War",
+      "cheatCount": 8,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07410.savepatch"
+    },
+    {
+      "titleId": "CUSA07581",
+      "platform": "PS4",
+      "title": "Atelier Firis",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07581.savepatch"
+    },
+    {
+      "titleId": "CUSA07615",
+      "platform": "PS4",
+      "title": "Yakuza Kiwami",
+      "cheatCount": 14,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07615.savepatch"
+    },
+    {
+      "titleId": "CUSA07691",
+      "platform": "PS4",
+      "title": ".hack//G.U. Last Recode",
+      "cheatCount": 16,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07691.savepatch"
+    },
+    {
+      "titleId": "CUSA07713",
+      "platform": "PS4",
+      "title": "Monster Hunter World",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07713.savepatch"
+    },
+    {
+      "titleId": "CUSA07820",
+      "platform": "PS4",
+      "title": "The Last of Us Part II",
+      "cheatCount": 13,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07820.savepatch"
+    },
+    {
+      "titleId": "CUSA07823",
+      "platform": "PS4",
+      "title": "Borderlands 3",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07823.savepatch"
+    },
+    {
+      "titleId": "CUSA07875",
+      "platform": "PS4",
+      "title": "Uncharted: The Lost Legacy",
+      "cheatCount": 4,
+      "hasKeystone": true,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07875.savepatch"
+    },
+    {
+      "titleId": "CUSA07931",
+      "platform": "PS4",
+      "title": "Samurai Warriors: Spirit of Sanada",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA07931.savepatch"
+    },
+    {
+      "titleId": "CUSA08161",
+      "platform": "PS4",
+      "title": "Devil May Cry 5",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08161.savepatch"
+    },
+    {
+      "titleId": "CUSA08216",
+      "platform": "PS4",
+      "title": "Devil May Cry 5",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08216.savepatch"
+    },
+    {
+      "titleId": "CUSA08495",
+      "platform": "PS4",
+      "title": "Dark Souls Remastered",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08495.savepatch"
+    },
+    {
+      "titleId": "CUSA08519",
+      "platform": "PS4",
+      "title": "Red Dead Redemption 2",
+      "cheatCount": 20,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08519.savepatch"
+    },
+    {
+      "titleId": "CUSA08570",
+      "platform": "PS4",
+      "title": "Ys VIII: Lacrimosa of DANA",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08570.savepatch"
+    },
+    {
+      "titleId": "CUSA08644",
+      "platform": "PS4",
+      "title": "Persona 5 Royal (JP)",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08644.savepatch"
+    },
+    {
+      "titleId": "CUSA08798",
+      "platform": "PS4",
+      "title": "Darksiders III",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08798.savepatch"
+    },
+    {
+      "titleId": "CUSA08880",
+      "platform": "PS4",
+      "title": "Darksiders III",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08880.savepatch"
+    },
+    {
+      "titleId": "CUSA08956",
+      "platform": "PS4",
+      "title": "Attack On Titan 2",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08956.savepatch"
+    },
+    {
+      "titleId": "CUSA08966",
+      "platform": "PS4",
+      "title": "Days Gone",
+      "cheatCount": 79,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA08966.savepatch"
+    },
+    {
+      "titleId": "CUSA09084",
+      "platform": "PS4",
+      "title": "L.A. Noire",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09084.savepatch"
+    },
+    {
+      "titleId": "CUSA09152",
+      "platform": "PS4",
+      "title": "Sword Art Online Fatal Bullet",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09152.savepatch"
+    },
+    {
+      "titleId": "CUSA09171",
+      "platform": "PS4",
+      "title": "Resident evil 2 remake",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09171.savepatch"
+    },
+    {
+      "titleId": "CUSA09193",
+      "platform": "PS4",
+      "title": "Resident Evil 2 Remake",
+      "cheatCount": 10,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09193.savepatch"
+    },
+    {
+      "titleId": "CUSA09276",
+      "platform": "PS4",
+      "title": "Demon Gaze 2",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09276.savepatch"
+    },
+    {
+      "titleId": "CUSA09303",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Odyssey",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09303.savepatch"
+    },
+    {
+      "titleId": "CUSA09311",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Odyssey",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09311.savepatch"
+    },
+    {
+      "titleId": "CUSA09344",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Odyssey",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09344.savepatch"
+    },
+    {
+      "titleId": "CUSA09402",
+      "platform": "PS4",
+      "title": "Hidden Dragon: Legend",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09402.savepatch"
+    },
+    {
+      "titleId": "CUSA09407",
+      "platform": "PS4",
+      "title": "Devil May Cry HD Collection",
+      "cheatCount": 11,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09407.savepatch"
+    },
+    {
+      "titleId": "CUSA09485",
+      "platform": "PS4",
+      "title": "Star Ocean: The Last Hope 4K & Full HD Remaster",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09485.savepatch"
+    },
+    {
+      "titleId": "CUSA09562",
+      "platform": "PS4",
+      "title": "Hidden Dragon: Legend",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09562.savepatch"
+    },
+    {
+      "titleId": "CUSA09824",
+      "platform": "PS4",
+      "title": "CODE VEIN",
+      "cheatCount": 8,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09824.savepatch"
+    },
+    {
+      "titleId": "CUSA09848",
+      "platform": "PS4",
+      "title": "Biomutant",
+      "cheatCount": 12,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09848.savepatch"
+    },
+    {
+      "titleId": "CUSA09923",
+      "platform": "PS4",
+      "title": "Digimon Story: Cyber Sleuth",
+      "cheatCount": 4,
+      "hasKeystone": true,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA09923.savepatch"
+    },
+    {
+      "titleId": "CUSA10036",
+      "platform": "PS4",
+      "title": "Monkey King: Hero is Back",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10036.savepatch"
+    },
+    {
+      "titleId": "CUSA10041",
+      "platform": "PS4",
+      "title": "Biomutant",
+      "cheatCount": 12,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10041.savepatch"
+    },
+    {
+      "titleId": "CUSA10136",
+      "platform": "PS4",
+      "title": "Labyrinth of Refrain: Coven of Dusk",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10136.savepatch"
+    },
+    {
+      "titleId": "CUSA10155",
+      "platform": "PS4",
+      "title": "The Witch and the Hundred Knight 2",
+      "cheatCount": 21,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10155.savepatch"
+    },
+    {
+      "titleId": "CUSA10156",
+      "platform": "PS4",
+      "title": "The Lost Child",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10156.savepatch"
+    },
+    {
+      "titleId": "CUSA10159",
+      "platform": "PS4",
+      "title": "Labyrinth of Refrain",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10159.savepatch"
+    },
+    {
+      "titleId": "CUSA10421",
+      "platform": "PS4",
+      "title": "Dynasty Warriors 9",
+      "cheatCount": 14,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10421.savepatch"
+    },
+    {
+      "titleId": "CUSA10507",
+      "platform": "PS4",
+      "title": "Remnant: From the Ashes",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10507.savepatch"
+    },
+    {
+      "titleId": "CUSA10872",
+      "platform": "PS4",
+      "title": "Shadow of Tomb Raider",
+      "cheatCount": 10,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA10872.savepatch"
+    },
+    {
+      "titleId": "CUSA11260",
+      "platform": "PS4",
+      "title": "Death Stranding",
+      "cheatCount": 30,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA11260.savepatch"
+    },
+    {
+      "titleId": "CUSA11456",
+      "platform": "PS4",
+      "title": "Ghost of Tsushima",
+      "cheatCount": 207,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA11456.savepatch"
+    },
+    {
+      "titleId": "CUSA11625",
+      "platform": "PS4",
+      "title": "Jump Force",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA11625.savepatch"
+    },
+    {
+      "titleId": "CUSA12025",
+      "platform": "PS4",
+      "title": "Kingdom Hearts III",
+      "cheatCount": 9,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12025.savepatch"
+    },
+    {
+      "titleId": "CUSA12031",
+      "platform": "PS4",
+      "title": "Kingdom Hearts III",
+      "cheatCount": 13,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12031.savepatch"
+    },
+    {
+      "titleId": "CUSA12041",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Odyssey",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12041.savepatch"
+    },
+    {
+      "titleId": "CUSA12042",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Odyssey",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12042.savepatch"
+    },
+    {
+      "titleId": "CUSA12047",
+      "platform": "PS4",
+      "title": "Sekiro: Shadows Die Twice",
+      "cheatCount": 25,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12047.savepatch"
+    },
+    {
+      "titleId": "CUSA12153",
+      "platform": "PS4",
+      "title": "Dead or Alive 6",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12153.savepatch"
+    },
+    {
+      "titleId": "CUSA12287",
+      "platform": "PS4",
+      "title": "Tales of Vesperia Definitive Edition",
+      "cheatCount": 15,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12287.savepatch"
+    },
+    {
+      "titleId": "CUSA12398",
+      "platform": "PS4",
+      "title": "The Forest",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12398.savepatch"
+    },
+    {
+      "titleId": "CUSA12555",
+      "platform": "PS4",
+      "title": "Dying Light 2",
+      "cheatCount": 9,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12555.savepatch"
+    },
+    {
+      "titleId": "CUSA12564",
+      "platform": "PS4",
+      "title": "The Surge 2",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12564.savepatch"
+    },
+    {
+      "titleId": "CUSA12605",
+      "platform": "PS4",
+      "title": "Death Stranding",
+      "cheatCount": 30,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA12605.savepatch"
+    },
+    {
+      "titleId": "CUSA13275",
+      "platform": "PS4",
+      "title": "Doom Eternal",
+      "cheatCount": 11,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13275.savepatch"
+    },
+    {
+      "titleId": "CUSA13326",
+      "platform": "PS4",
+      "title": "God eater 3",
+      "cheatCount": 11,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13326.savepatch"
+    },
+    {
+      "titleId": "CUSA13330",
+      "platform": "PS4",
+      "title": "They Are Billions",
+      "cheatCount": 6,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13330.savepatch"
+    },
+    {
+      "titleId": "CUSA13367",
+      "platform": "PS4",
+      "title": "Asterix & Obelix XXL 2",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13367.savepatch"
+    },
+    {
+      "titleId": "CUSA13463",
+      "platform": "PS4",
+      "title": "They Are Billions",
+      "cheatCount": 6,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13463.savepatch"
+    },
+    {
+      "titleId": "CUSA13470",
+      "platform": "PS4",
+      "title": "Asterix & Obelix XXL 2",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13470.savepatch"
+    },
+    {
+      "titleId": "CUSA13801",
+      "platform": "PS4",
+      "title": "Sekiro: Shadows Die Twice",
+      "cheatCount": 23,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13801.savepatch"
+    },
+    {
+      "titleId": "CUSA13826",
+      "platform": "PS4",
+      "title": "Resonance of Fate 4K/HD remastered",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13826.savepatch"
+    },
+    {
+      "titleId": "CUSA13830",
+      "platform": "PS4",
+      "title": "Remnant: From the Ashes",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13830.savepatch"
+    },
+    {
+      "titleId": "CUSA13909",
+      "platform": "PS4",
+      "title": "Sekiro: Shadows Die Twice",
+      "cheatCount": 25,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA13909.savepatch"
+    },
+    {
+      "titleId": "CUSA14026",
+      "platform": "PS4",
+      "title": "Marvel’s Avengers",
+      "cheatCount": 22,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14026.savepatch"
+    },
+    {
+      "titleId": "CUSA14168",
+      "platform": "PS4",
+      "title": "Resident Evil 3 Remake",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14168.savepatch"
+    },
+    {
+      "titleId": "CUSA14169",
+      "platform": "PS4",
+      "title": "Resident Evil Resistance",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14169.savepatch"
+    },
+    {
+      "titleId": "CUSA14390",
+      "platform": "PS4",
+      "title": "Tom Clancy's Ghost Recon",
+      "cheatCount": 14,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14390.savepatch"
+    },
+    {
+      "titleId": "CUSA14409",
+      "platform": "PS4",
+      "title": "Castle Crashers Remastered",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14409.savepatch"
+    },
+    {
+      "titleId": "CUSA14503",
+      "platform": "PS4",
+      "title": "Dragon Star Varnir",
+      "cheatCount": 28,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14503.savepatch"
+    },
+    {
+      "titleId": "CUSA14637",
+      "platform": "PS4",
+      "title": "Ultra Age",
+      "cheatCount": 6,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14637.savepatch"
+    },
+    {
+      "titleId": "CUSA14655",
+      "platform": "PS4",
+      "title": "Dragonball Z Kakarot",
+      "cheatCount": 36,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14655.savepatch"
+    },
+    {
+      "titleId": "CUSA14835",
+      "platform": "PS4",
+      "title": "Dragonball Z Kakarot",
+      "cheatCount": 36,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA14835.savepatch"
+    },
+    {
+      "titleId": "CUSA15101",
+      "platform": "PS4",
+      "title": "Castlevania Anniversary Collection",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15101.savepatch"
+    },
+    {
+      "titleId": "CUSA15175",
+      "platform": "PS4",
+      "title": "Crystar",
+      "cheatCount": 73,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15175.savepatch"
+    },
+    {
+      "titleId": "CUSA15257",
+      "platform": "PS4",
+      "title": "Crystar",
+      "cheatCount": 87,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15257.savepatch"
+    },
+    {
+      "titleId": "CUSA15414",
+      "platform": "PS4",
+      "title": "Doom Eternal",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15414.savepatch"
+    },
+    {
+      "titleId": "CUSA15526",
+      "platform": "PS4",
+      "title": "Nioh 2",
+      "cheatCount": 13,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15526.savepatch"
+    },
+    {
+      "titleId": "CUSA15532",
+      "platform": "PS4",
+      "title": "Nioh 2",
+      "cheatCount": 13,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15532.savepatch"
+    },
+    {
+      "titleId": "CUSA15609",
+      "platform": "PS4",
+      "title": "Ninja Gaiden Master Collection",
+      "cheatCount": 8,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15609.savepatch"
+    },
+    {
+      "titleId": "CUSA15696",
+      "platform": "PS4",
+      "title": "Ys IX: Monstrum Nox",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15696.savepatch"
+    },
+    {
+      "titleId": "CUSA15724",
+      "platform": "PS4",
+      "title": "Dragon Star Varnir",
+      "cheatCount": 28,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA15724.savepatch"
+    },
+    {
+      "titleId": "CUSA16120",
+      "platform": "PS4",
+      "title": "Langrisser I & II",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA16120.savepatch"
+    },
+    {
+      "titleId": "CUSA16194",
+      "platform": "PS4",
+      "title": "Dirt 5",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA16194.savepatch"
+    },
+    {
+      "titleId": "CUSA16195",
+      "platform": "PS4",
+      "title": "Dirt 5",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA16195.savepatch"
+    },
+    {
+      "titleId": "CUSA16298",
+      "platform": "PS4",
+      "title": "Monkey King: Hero is Back",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA16298.savepatch"
+    },
+    {
+      "titleId": "CUSA16311",
+      "platform": "PS4",
+      "title": "Monkey King: Hero is Back",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA16311.savepatch"
+    },
+    {
+      "titleId": "CUSA16563",
+      "platform": "PS4",
+      "title": "Dusk diver",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA16563.savepatch"
+    },
+    {
+      "titleId": "CUSA16978",
+      "platform": "PS4",
+      "title": "trials of mana",
+      "cheatCount": 58,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA16978.savepatch"
+    },
+    {
+      "titleId": "CUSA17416",
+      "platform": "PS4",
+      "title": "Persona 5 Royal",
+      "cheatCount": 34,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA17416.savepatch"
+    },
+    {
+      "titleId": "CUSA17419",
+      "platform": "PS4",
+      "title": "Persona 5 Royal",
+      "cheatCount": 34,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA17419.savepatch"
+    },
+    {
+      "titleId": "CUSA17637",
+      "platform": "PS4",
+      "title": "Dead or school",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA17637.savepatch"
+    },
+    {
+      "titleId": "CUSA17962",
+      "platform": "PS4",
+      "title": "The Last of Us: Part II",
+      "cheatCount": 13,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA17962.savepatch"
+    },
+    {
+      "titleId": "CUSA18008",
+      "platform": "PS4",
+      "title": "Resident Evil Village",
+      "cheatCount": 11,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA18008.savepatch"
+    },
+    {
+      "titleId": "CUSA18522",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Valhalla",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA18522.savepatch"
+    },
+    {
+      "titleId": "CUSA18524",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Valhalla",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA18524.savepatch"
+    },
+    {
+      "titleId": "CUSA18534",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Valhalla",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA18534.savepatch"
+    },
+    {
+      "titleId": "CUSA18535",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Valhalla",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA18535.savepatch"
+    },
+    {
+      "titleId": "CUSA18536",
+      "platform": "PS4",
+      "title": "Assassin's Creed® Valhalla",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA18536.savepatch"
+    },
+    {
+      "titleId": "CUSA18723",
+      "platform": "PS4",
+      "title": "Elden Ring",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA18723.savepatch"
+    },
+    {
+      "titleId": "CUSA19493",
+      "platform": "PS4",
+      "title": "Disciples liberation",
+      "cheatCount": 22,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA19493.savepatch"
+    },
+    {
+      "titleId": "CUSA19521",
+      "platform": "PS4",
+      "title": "Disciples liberation",
+      "cheatCount": 22,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA19521.savepatch"
+    },
+    {
+      "titleId": "CUSA19602",
+      "platform": "PS4",
+      "title": "Remnant: From the Ashes",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA19602.savepatch"
+    },
+    {
+      "titleId": "CUSA20034",
+      "platform": "PS4",
+      "title": "The Legend of Heroes: Trails of Cold Steel IV",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA20034.savepatch"
+    },
+    {
+      "titleId": "CUSA20414",
+      "platform": "PS4",
+      "title": "Ys IX: Monstrum Nox",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA20414.savepatch"
+    },
+    {
+      "titleId": "CUSA24705",
+      "platform": "PS4",
+      "title": "Horizon Forbidden West",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA24705.savepatch"
+    },
+    {
+      "titleId": "CUSA25090",
+      "platform": "PS4",
+      "title": "Bleach Rebirth of Souls",
+      "cheatCount": 19,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA25090.savepatch"
+    },
+    {
+      "titleId": "CUSA25234",
+      "platform": "PS4",
+      "title": "Dungeons & Dragons: Dark Alliance",
+      "cheatCount": 14,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA25234.savepatch"
+    },
+    {
+      "titleId": "CUSA26097",
+      "platform": "PS4",
+      "title": "King's Bounty II",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA26097.savepatch"
+    },
+    {
+      "titleId": "CUSA26734",
+      "platform": "PS4",
+      "title": "Biomutant",
+      "cheatCount": 12,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA26734.savepatch"
+    },
+    {
+      "titleId": "CUSA27387",
+      "platform": "PS4",
+      "title": "Hades",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA27387.savepatch"
+    },
+    {
+      "titleId": "CUSA27746",
+      "platform": "PS4",
+      "title": "Demon Gaze EXTRA",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA27746.savepatch"
+    },
+    {
+      "titleId": "CUSA27774",
+      "platform": "PS4",
+      "title": "The Legend of Heroes: Trails through Daybreak (Kuro no Kiseki)",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA27774.savepatch"
+    },
+    {
+      "titleId": "CUSA28133",
+      "platform": "PS4",
+      "title": "ELEX 2",
+      "cheatCount": 22,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA28133.savepatch"
+    },
+    {
+      "titleId": "CUSA28134",
+      "platform": "PS4",
+      "title": "ELEX 2",
+      "cheatCount": 22,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA28134.savepatch"
+    },
+    {
+      "titleId": "CUSA28183",
+      "platform": "PS4",
+      "title": "lost judgement",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA28183.savepatch"
+    },
+    {
+      "titleId": "CUSA28447",
+      "platform": "PS4",
+      "title": "Atelier Sophie 2: The Alchemist of the Mysterious Dream",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA28447.savepatch"
+    },
+    {
+      "titleId": "CUSA28770",
+      "platform": "PS4",
+      "title": "JoJo's Bizarre Adventure: All-Star Battle",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA28770.savepatch"
+    },
+    {
+      "titleId": "CUSA28934",
+      "platform": "PS4",
+      "title": "The Legend of Heroes: Trails from Zero",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA28934.savepatch"
+    },
+    {
+      "titleId": "CUSA29189",
+      "platform": "PS4",
+      "title": "The Legend of Heroes: Trails to Azure",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA29189.savepatch"
+    },
+    {
+      "titleId": "CUSA29214",
+      "platform": "PS4",
+      "title": "Tales of Symphonia Remastered",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA29214.savepatch"
+    },
+    {
+      "titleId": "CUSA29331",
+      "platform": "PS4",
+      "title": "The Ascent",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA29331.savepatch"
+    },
+    {
+      "titleId": "CUSA29578",
+      "platform": "PS4",
+      "title": "stranger of paradise",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA29578.savepatch"
+    },
+    {
+      "titleId": "CUSA29579",
+      "platform": "PS4",
+      "title": "stranger of paradise",
+      "cheatCount": 7,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA29579.savepatch"
+    },
+    {
+      "titleId": "CUSA29833",
+      "platform": "PS4",
+      "title": "Dandy Ace",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA29833.savepatch"
+    },
+    {
+      "titleId": "CUSA30202",
+      "platform": "PS4",
+      "title": "Sifu",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": true,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA30202.savepatch"
+    },
+    {
+      "titleId": "CUSA31348",
+      "platform": "PS4",
+      "title": "Crisis Core: Final Fantasy VII: Reunion",
+      "cheatCount": 31,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA31348.savepatch"
+    },
+    {
+      "titleId": "CUSA31390",
+      "platform": "PS4",
+      "title": "The DioField Chronicle",
+      "cheatCount": 10,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA31390.savepatch"
+    },
+    {
+      "titleId": "CUSA31396",
+      "platform": "PS4",
+      "title": "The DioField Chronicle",
+      "cheatCount": 10,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA31396.savepatch"
+    },
+    {
+      "titleId": "CUSA31854",
+      "platform": "PS4",
+      "title": "STAR OCEAN THE DIVINE FORCE",
+      "cheatCount": 56,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA31854.savepatch"
+    },
+    {
+      "titleId": "CUSA31855",
+      "platform": "PS4",
+      "title": "STAR OCEAN THE DIVINE FORCE",
+      "cheatCount": 56,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA31855.savepatch"
+    },
+    {
+      "titleId": "CUSA32171",
+      "platform": "PS4",
+      "title": "Like a Dragon: Ishin!",
+      "cheatCount": 10,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA32171.savepatch"
+    },
+    {
+      "titleId": "CUSA32283",
+      "platform": "PS4",
+      "title": "Dusk Diver 2",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA32283.savepatch"
+    },
+    {
+      "titleId": "CUSA32315",
+      "platform": "PS4",
+      "title": "Dusk Diver 2",
+      "cheatCount": 5,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA32315.savepatch"
+    },
+    {
+      "titleId": "CUSA33212",
+      "platform": "PS4",
+      "title": "VALKYRIE ELYSIUM",
+      "cheatCount": 12,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA33212.savepatch"
+    },
+    {
+      "titleId": "CUSA33214",
+      "platform": "PS4",
+      "title": "VALKYRIE ELYSIUM",
+      "cheatCount": 12,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA33214.savepatch"
+    },
+    {
+      "titleId": "CUSA33388",
+      "platform": "PS4",
+      "title": "Resident Evil 4 REMAKE",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA33388.savepatch"
+    },
+    {
+      "titleId": "CUSA33817",
+      "platform": "PS4",
+      "title": "Final Fantasy Pixel Remaster",
+      "cheatCount": 4,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA33817.savepatch"
+    },
+    {
+      "titleId": "CUSA34119",
+      "platform": "PS4",
+      "title": "Monster Hunter Rise",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA34119.savepatch"
+    },
+    {
+      "titleId": "CUSA34384",
+      "platform": "PS4",
+      "title": "God Of War Ragnarök",
+      "cheatCount": 14,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA34384.savepatch"
+    },
+    {
+      "titleId": "CUSA34394",
+      "platform": "PS4",
+      "title": "God Of War Ragnarök",
+      "cheatCount": 14,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA34394.savepatch"
+    },
+    {
+      "titleId": "CUSA34766",
+      "platform": "PS4",
+      "title": "Granblue Fantasy: Relink",
+      "cheatCount": 23,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA34766.savepatch"
+    },
+    {
+      "titleId": "CUSA35791",
+      "platform": "PS4",
+      "title": "Unicorn Overlord",
+      "cheatCount": 3,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA35791.savepatch"
+    },
+    {
+      "titleId": "CUSA36581",
+      "platform": "PS4",
+      "title": "Prince of Persia The Lost Crown",
+      "cheatCount": 8,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA36581.savepatch"
+    },
+    {
+      "titleId": "CUSA36847",
+      "platform": "PS4",
+      "title": "Lies of P",
+      "cheatCount": 8,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA36847.savepatch"
+    },
+    {
+      "titleId": "CUSA36848",
+      "platform": "PS4",
+      "title": "Lies of P",
+      "cheatCount": 8,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA36848.savepatch"
+    },
+    {
+      "titleId": "CUSA40359",
+      "platform": "PS4",
+      "title": "Ys X: Nordics",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA40359.savepatch"
+    },
+    {
+      "titleId": "CUSA42502",
+      "platform": "PS4",
+      "title": "Shin Megami Tensei V: Vengeance",
+      "cheatCount": 17,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA42502.savepatch"
+    },
+    {
+      "titleId": "CUSA42697",
+      "platform": "PS4",
+      "title": "Shin Megami Tensei V: Vengeance",
+      "cheatCount": 17,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA42697.savepatch"
+    },
+    {
+      "titleId": "CUSA42698",
+      "platform": "PS4",
+      "title": "Shin Megami Tensei V: Vengeance",
+      "cheatCount": 17,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA42698.savepatch"
+    },
+    {
+      "titleId": "CUSA46680",
+      "platform": "PS4",
+      "title": "Goat Simulator 3",
+      "cheatCount": 2,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA46680.savepatch"
+    },
+    {
+      "titleId": "CUSA47038",
+      "platform": "PS4",
+      "title": "Metaphor: ReFantazio",
+      "cheatCount": 103,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA47038.savepatch"
+    },
+    {
+      "titleId": "CUSA47529",
+      "platform": "PS4",
+      "title": "Ys X: Nordics",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA47529.savepatch"
+    },
+    {
+      "titleId": "CUSA47530",
+      "platform": "PS4",
+      "title": "Ys X: Nordics",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA47530.savepatch"
+    },
+    {
+      "titleId": "CUSA48262",
+      "platform": "PS4",
+      "title": "Lunar Remastered",
+      "cheatCount": 25,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA48262.savepatch"
+    },
+    {
+      "titleId": "CUSA49814",
+      "platform": "PS4",
+      "title": "The Legend of Heroes: Trails through Daybreak II",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA49814.savepatch"
+    },
+    {
+      "titleId": "CUSA49939",
+      "platform": "PS4",
+      "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "cheatCount": 9,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA49939.savepatch"
+    },
+    {
+      "titleId": "CUSA51534",
+      "platform": "PS4",
+      "title": "The Legend of Heroes: Trails beyond the Horizon",
+      "cheatCount": 1,
+      "hasKeystone": false,
+      "untested": false,
+      "source": "bucanero/apollo-patches",
+      "patchFile": "PS4/CUSA51534.savepatch"
+    }
+  ]
+}
