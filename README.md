@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/savesmith-banner.jpg" alt="SaveSmith — Open-Source PS4 & PS5 Save Workbench" width="100%">
+  <img src="assets/savesmith-banner.png" alt="SaveSmith — Open-Source PS4 & PS5 Save Workbench" width="100%">
 </p>
 
 <p align="center">
@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2F8CFF"></a>
-  <a href="COMPATIBILITY.md"><img alt="PS4 Save Patches" src="https://img.shields.io/badge/PS4%20patches-267-00B4D8"></a>
-  <a href="COMPATIBILITY.md"><img alt="PS5 Plugins" src="https://img.shields.io/badge/PS5%20plugins-17%20experimental-7C3AED"></a>
-  <a href="ROADMAP.md"><img alt="Status: Planning / Phase 0" src="https://img.shields.io/badge/status-Phase%200%20Foundation-orange"></a>
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-D7B16C?labelColor=171715"></a>
+  <a href="COMPATIBILITY.md"><img alt="PS4 Save Patches" src="https://img.shields.io/badge/PS4%20patches-267-D7B16C?labelColor=171715"></a>
+  <a href="COMPATIBILITY.md"><img alt="PS5 Plugins" src="https://img.shields.io/badge/PS5%20plugins-17%20experimental-D7B16C?labelColor=171715"></a>
+  <a href="ROADMAP.md"><img alt="Status: Phase 0 Foundation" src="https://img.shields.io/badge/status-Phase%200%20Foundation-8C7449?labelColor=171715"></a>
 </p>
 
 ---
